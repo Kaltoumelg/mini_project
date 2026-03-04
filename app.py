@@ -2,7 +2,7 @@ import streamlit as st
 import ollama
 
 st.set_page_config(page_title="Local ChatGPT", page_icon="🤖")
-st.title("🤖 My Local ChatGPT")
+st.title("My Local ChatGPT")
 
 # Store chat history
 if "messages" not in st.session_state:
